@@ -1,0 +1,9 @@
+* text=auto
+*.md text eol=lf
+*.ms14 binary
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.doc binary
+*.docx binary

@@ -1,0 +1,31 @@
+# Multisim
+* (Security copy)
+*.ms14.bak
+# AD
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+# Keil
+Objects/
+Listings/
+*.uvguix.*
+*.uvgui.*
+*.obj
+*.lst
+# Local
+~$*
+*.tmp
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+/AM信号源_射频放大.ms14
+/仿真/AM信号源_射频放大.ms14
